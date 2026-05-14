@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to my web page</title>
+<style>
+body {
+    background-image: url('bgcolor1.jpg');
+    background-position: center;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    margin-left:0.5cm;
+}
+#b{
+    padding-top:50px;
+    width:50%;
+    height:1cm;
+    margin:auto;
+}
+h1 {
+    color: black;
+    background-color:white;
+    border: 5px solid brown;
+    text-align:left;
+    outline:5px double blue;
+    outline-offset:5px;
+    display:inline-block;
+    padding:2px;
+}
+.main-heading {
+    color: black;
+    border: none;
+    text-align: center;
+    background-color: none;
+    outline:none;
+    display:inline;    
+}
+p {
+    font-size: 18px;
+    line-height:1.5;
+}
+.large-link {
+    font-size: 20px;
+}
+.table-container {
+    overflow-x: auto;
+}
+table {
+    width: 80%;
+    text-align: center;
+    border-collapse: collapse;
+}
+th {
+    background-color: yellow;
+}
+th, td {
+    padding:10px;
+    border:1px solid black;
+}
+tr:hover{
+    background-color:blue;
+    color:red;
+}
+select {
+    background-color: green;
+    width: 30%;
+    height: 35px;
+    color:white;
+}
+#z { 
+    border:5px solid red;
+    text-align:justify;
+    height:5cm;
+    width:60%;
+    overflow:scroll;
+    padding:10px;
+}
+#html{
+    float:left;
+    margin-right:15px;
+    border-radius:10px;
+}
+#code{
+    float:right;
+    margin-left:15px;
+    border-radius:10px;
+}
+img{
+    border-radius:20px;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    opacity:0.7;
+}
+@media(max-width:768px){
+    table, #z {
+        width:100%;
+    }
+}
+#topBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: black;
+    color: white;
+    padding: 10px;
+    cursor: pointer; 
+}
+#bottomBtn{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: black;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+.h{
+    position: sticky;
+    top: 0;
+    background: yellow;
+    padding: 5px;
+}
+div{ text-align:center;
+font-size:20px;}
+.g{background: red;
+    padding: 5px;}
+.i{background: pink;
+    padding: 5px;}
+.j{background: brown;
+    padding: 5px;}
+</style>
+</head>
+
+<body>
+
+<div style="text-align:center; background:black;">
+    <h1 class="main-heading" id="b">Welcome To My Page</h1>
+</div>
+
+<hr width="80%" size="5" color="black"><br>
+
+<div class="g">COMPUTER</div>
+<div class="h">HTML</div>
+<div class="i">CSS </div>
+<div class="j">JAVASCRIPT</div><br>
+
+<div>
+<p class="k" style="text-align:justify;">
+<img src="htmlp.jpg" height="150px" width="150px" id="html">
+<img src="code.jpg" height="150px" width="150px" id="code">
+
+A computer is an electronic machine that processes data and converts it into meaningful information. It works on the basic cycle of input, processing, and output. A computer can perform many tasks such as calculations, storing data, and running different programs with high speed and accuracy. It has various components like input devices</p>
+</div>
+
+<br><br><br><br>
+
+<h1>Q1. What is Computer?</h1><br>
+<p> Computer is an electronic device which can accept data, process it and give meaningful output.</p>
+
+<img src="c p.jpg" height="300" width="400" alt="Computer Image"><br><br>
+
+<h2>Parts of Computer</h2>
+<ul>
+<li>Input Devices
+<ul>
+<li>Keyboard</li>
+<li>Mouse</li>
+<li>Scanner</li>
+</ul>
+</li>
+
+<li>Output Devices
+<ul>
+<li>Monitor</li>
+<li>Printer</li>
+<li>Speaker</li>
+</ul>
+</li>
+
+<li>Storage Devices
+<ul>
+<li>Hard Disk</li>
+<li>Pen Drive</li>
+<li>CD/DVD</li>
+</ul>
+</li>
+</ul>
+
+<br>
+
+<h1>Q2. Who is the father of computer?</h1><br>
+<p style="text-align: justify;">Charles Babbage is known as the father of computer.</p>
+
+<br>
+
+<h1>Q3. How many types of memory are there?</h1><br>
+
+<p><b>1. Primary Memory (Main Memory)</b><br>
+RAM (Volatile)<br>
+ROM (Non-volatile)</p>
+
+<p><b>2. Secondary Memory</b><br>
+Hard Disk / SSD<br>
+Pen Drive<br>
+CD / DVD<br>
+Memory Card</p>
+
+<p><b>3. Cache Memory</b> – Very fast memory between CPU and RAM.</p>
+
+<p><b>4. Virtual Memory</b> – Uses part of secondary storage as temporary RAM.</p>
+
+<br>
+
+<img src="memory p.webp" height="300" width="400" alt="Memory Image"><br><br>
+
+<h1>Links Section</h1><br><br>
+<p>This is my YouTube channel. There is only one video on this channel.</p>
+<a href="https://www.youtube.com/watch?v=iS73whyaO4I" target="_blank" class="large-link">
+My YouTube Channel
+</a>
+<p>This is my second web page.</p>
+
+<a href="abc.html" target="_blank" class="large-link">
+My Second Web Page
+</a>
+<br><br>
+
+<b>From here, you can click on any app and start using it.</b><br><br>
+
+<a href="https://www.youtube.com/" target="_blank">
+<img src="youtube.png" height="100" width="100" alt="YouTube">
+</a>
+
+<a href="https://www.instagram.com/" target="_blank">
+<img src="instagram.png" height="100" width="100" alt="Instagram">
+</a>
+
+<a href="https://www.facebook.com/" target="_blank">
+<img src="facebook.png" height="100" width="100" alt="Facebook">
+</a>
+
+<br><br>
+
+<div class="table-container">
+<table border="5" bgcolor="yellow" align="left" bordercolor="green">
+<tr>
+<th rowspan="5">D<br>I<br>P<br>L<br>O<br>M<br>A</th>
+<th colspan="5">STUDENT'S DATA </th>
+</tr>
+
+<tr>
+<th>Student Name</th>
+<th>Father's Name</th>  
+<th>Registration No.</th>
+<th colspan="2">Mobile No.</th>
+</tr>
+
+<tr>
+<td valign="bottom">Trilok</td>
+<td>Lal Singh</td>
+<td>25DPCGC119</td>
+<td>9034839298</td>
+<td>9034839298</td>
+</tr>
+
+<tr>
+<td>Nitin</td>
+<td>Sundar</td>
+<td>25DPCGC112</td>
+<td>9046768848</td>
+<td>9034839298</td>
+</tr>
+
+<tr>
+<td>Lakshay</td>
+<td>Sanjay</td>
+<td>25DPCGC110</td>
+<td>9034839298</td>
+<td>9034839298</td>
+</tr>
+</table>
+</div>
+
+<br><br>
+
+<form>
+<fieldset>
+<legend>Personal Data</legend>
+
+Name: <input type="text"><br><br>
+Father's Name: <input type="text"><br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+<br><br>
+
+Email: <input type="email"><br><br>
+<input type="submit">
+
+</fieldset>
+
+<br><br>
+<h2 style="background-color:black; color:white; display:inline;">Video</h2><br><br>
+<video width="400" height="400" controls>
+<source src="video.mp4" type="video/mp4">
+</video><br> <br>
+<h2 style="background-color:black; color:white; display:inline;">Song</h2><br><br>
+<audio width="50" height="40" controls>
+<source src="song.mp4" type="audio/mp4">
+</audio>
+<br><br>
+Choose Course:
+<br><br>
+<select>
+<option>--Class--</option>
+<option>9th</option>
+<option>10th</option>
+<option>11th</option>
+<option>12th</option>
+</select>
+
+<br><br>
+
+<select>
+<option>--Computer Course--</option>
+
+<optgroup label="3 Month Course">
+<option>BCC</option>
+<option>CCF</option>
+</optgroup>
+
+<optgroup label="6 Month Course">
+<option>DCA</option>
+</optgroup>
+
+<optgroup label="1 Year Course">
+<option>ADCA</option>
+</optgroup>
+</select>
+
+<br><br>
+
+<select>
+<option>--Spoken English--</option>
+<option>Basic</option>
+<option>Intermediate</option>
+<option>Advance</option>
+</select>
+
+</form>
+
+<br>
+
+<b>About the Webpage</b><br>
+
+<p id="z">
+On the Insert tab, the galleries include items that are designed to coordinate with the overall look of your document. You can use these galleries to insert tables, headers, footers, lists, cover pages, and other document building blocks. When you create pictures, charts, or diagrams, they also coordinate with your current document look.<br>
+You can easily change the formatting of selected text in the document text by choosing a look for the selected text from the Quick Styles gallery on the Home tab. 
+</p>
+<div id="topBtn" onclick="window.scrollTo ({top:0, behavior:'smooth'})">
+↑
+</div>
+<div id="bottomBtn" onclick="window.scrollTo({top:document.body.scrollHeight, behavior:'smooth'})">
+↓
+</div>
+<h2>Website Wikipedia</h2>
+    <iframe src="https://www.wikipedia.org" width="400" height="200">
+    </iframe>
+</body>
+</html>
